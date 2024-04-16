@@ -1,0 +1,1 @@
+![Organizador Gráfico Idea Central y Seis Ideas Secundarias Relacionadas con Flechas Moderno Profesional Blanco y Multicolor](https://github.com/Aldrin-Dux/Deber1/assets/147664340/cb202f99-1f23-4115-8d5e-a783a4ac43bf)
